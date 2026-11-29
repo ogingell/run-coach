@@ -17,7 +17,7 @@ Things Oliver has told the coach that apply beyond the day he said them. **These
 
 | Date given | Instruction | Applies |
 |---|---|---|
-| 2026-11-27 | Sun 29 Nov: **play by ear** — keep 22k (15k easy, 5k @4:15, 2k CD) but if legs sore the 5k becomes easy. **Race week W15 (30 Nov–6 Dec): only ~20k easy @5:10–5:30 total, no track, no quality**, Sat 5 Dec short shakeout only. | 29 Nov – 6 Dec 2026 |
+| 2026-11-27 | **Race week W15 (30 Nov–6 Dec): only ~20k easy @5:10–5:30 total, no track, no quality**, Sat 5 Dec short shakeout only. | 30 Nov – 6 Dec 2026 |
 | 2026-11-08 | Entered Kew 10km on Sat 3 Apr 2027 (spring race; Valencia 6 Dec 2026 first). Next goal race is Hackney Half (assumed Sun 16 May 2027, date to confirm); Kew is the ~6-week fitness check, target ~36:30. Post-Valencia block is half-marathon focused (draft in chat 2026-11-08). | After Valencia |
 
 Format: date given · the instruction in his terms · when it bites. Remove a row only once it has passed or he has retracted it.
@@ -92,7 +92,7 @@ Watch for: a big weekend ride landing the day before a key session, or bike volu
 | 11 | 2–8 Nov | Peak / longest MP session — DONE 106.2k | 105 (actual 106.2) |
 | 12 | 9–15 Nov | **Down week** — DONE 80.6k | 80 (actual 80.6) |
 | 13 | 16–22 Nov | Sharpen — DONE 87.4k | 85 (actual 87.4) |
-| 14 | 23–29 Nov | Taper | 60 |
+| 14 | 23–29 Nov | Taper — DONE 60.8k | 60 (actual 60.8) |
 | 15 | 30 Nov–6 Dec | Race week | 35 + race |
 
 Long run progression (Sundays): build 20 → 32–35 km by weeks 10–11. From week 5 it carries the MP work, since it's the only long session available.
@@ -117,7 +117,7 @@ Long run progression (Sundays): build 20 → 32–35 km by weeks 10–11. From w
 | 11 | 8 Nov | DONE 35.0k | 11k easy · 22k @4:14 continuous (HR 152–162) · 2k CD — effort 187, 'biggest run of the block done' | 22 |
 | 12 ↓ | 15 Nov | DONE 25.7k | all easy @5:03 avg ('25 steady', 2h of rain, 202m climb) — HR 149/162, cad 83, effort 90 | 0 |
 | 13 | 22 Nov | DONE 28.0k | 7k WU · 3×5k @3:59 (19:59/19:57/19:59) off 1k floats · 4k CD — race-day shoes, HR ~155–171, effort 133; ran faster than the 4:15 brief | 15 |
-| 14 | 29 Nov | 22k | 15k easy @5:00–5:20 · 5k @4:15 · 2k CD — by ear: if sore after hard Sat parkrun, 5k becomes easy | 5 (or 0) |
+| 14 | 29 Nov | DONE 22.0k | 11k easy · 6k pickups @4:11 avg (HR 173–176) · 5k CD — effort 166, HR 163/184 | 6 |
 
 **Don't pace the warm-up, cool-down or floats.** Distances only. He knows what easy feels like and the pace table is above; spelling out "@5:00–5:20" on every support segment clutters the session and buries the number that matters. The pace goes on the work — MP reps, threshold segments, and any run that is *entirely* easy.
 
@@ -142,6 +142,7 @@ Suggested tune-up: a half marathon around week 8 (12–18 Oct) to validate MP.
 ## Log
 Newest entries first. The daily task appends here.
 
+- **2026-11-29 (eve)** — No Telegram replies. Sun 29 Nov long run done: 22.0k, 11k easy, 6k pickups @~4:11 (HR 173–176), 5k CD, effort 166 — quicker/longer than 5k @4:15 brief. W14 closed 60.8k vs 60k 🟢; run 5h04, bike 38.9k (1h50), total 6h54. Past 5 (W9–W13) all 🟢. Prescribed: W15 ~20k easy @5:10–5:30 Mon–Fri, no track, Sat 3–4k shakeout, Valencia Sun 6 Dec start @4:15. Footer flag: easy only from here. Estimate ~2:54, sub-3 ~80% unchanged. Countdown 7 days, 0 Sundays. Standing row trimmed to W15 only. App snapshot +1 activity (with splits). Strava via MCP.
 - **2026-11-29** — No Telegram replies. No new Strava since Sat 28 Nov parkrun #96 (18:38, 5.08k @3:40, HR 171/186, effort 42). W14 (60k) to date: 38.8k run (3h22), bike 38.9k (1h50); 5h11; track skipped, easy all banked (30.5k). Prescribed today: Sun 29 Nov 22k — 15k easy @5:00–5:20, 5k @4:15 (by ear), 2k CD; lands ~61k. Next W15: ~20k easy, Sat shakeout 3–4k, race. Past 5 (W9–W13) all 🟢. Estimate ~2:54, sub-3 ~80% unchanged. Countdown 7 days, 1 Sunday. Standing rows unchanged (Sun 29 Nov/W15 row prunes after today). App snapshot not updated (nothing new). Strava via MCP.
 - **2026-11-28** — No Telegram replies. Sat parkrun #96 (Dulwich) 18:38 on watch, 5.08k @3:40, HR 171/186, effort 42 — hard effort as agreed, splits 3:42/3:45/3:36/3:48/3:31; plus WU 1.8k, CD 1.5k. Fri 27 Nov 4.4k @5:24. W14 (60k) to date: 38.8k run, 38.9k bike; 5h11; track skipped; Sun 22k projects ~61k. Prescribed: Sun 29 Nov 22k (15k easy, 5k @4:15 by ear, 2k CD); W15 ~20k easy, Sat shakeout 3–4k. Past 5 (W9–W13) all 🟢. Estimate ~2:54, sub-3 ~80% unchanged. Countdown 8 days, 1 Sunday. Standing row for Sat parkrun retired; Sun/W15 row kept. App snapshot +3 activities. Strava via MCP (strava.sh has no credentials in cloud).
 - **2026-11-28 (earlier)** — No Telegram replies. Fri 27 Nov: lunch run 4.4k @5:24 (effort 14) + 2 commute rides. W14 (60k) to date: 30.5k run, bike 38.9k; 4h37 total; track skipped, easy all banked, projects ~62k. Prescribed today: hard parkrun ~18:00 (3:40–3:45 open) per standing instruction; Sun 29 Nov 22k, 15k easy, 5k @4:15, 2k CD, by ear. Next W15: ~15k easy, Sat shakeout 3–4k, race. Past 5 (W9–W13) all 🟢. Estimate ~2:54, sub-3 ~80% unchanged. Countdown 8 days, 1 Sunday. No standing instructions changed. App snapshot +3 activities. Strava via MCP. Note: the sent progress report wrongly said 'nine consecutive block weeks' (it is five, W9–W13 in the table).
