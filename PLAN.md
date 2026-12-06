@@ -17,7 +17,6 @@ Things Oliver has told the coach that apply beyond the day he said them. **These
 
 | Date given | Instruction | Applies |
 |---|---|---|
-| 2026-11-27 | **Race week W15 (30 Nov–6 Dec): only ~20k easy @5:10–5:30 total, no track, no quality**, Sat 5 Dec short shakeout only. | 30 Nov – 6 Dec 2026 |
 | 2026-11-08 | Entered Kew 10km on Sat 3 Apr 2027 (spring race; Valencia 6 Dec 2026 first). Next goal race is Hackney Half (assumed Sun 16 May 2027, date to confirm); Kew is the ~6-week fitness check, target ~36:30. Post-Valencia block is half-marathon focused (draft in chat 2026-11-08). | After Valencia |
 
 Format: date given · the instruction in his terms · when it bites. Remove a row only once it has passed or he has retracted it.
@@ -93,7 +92,7 @@ Watch for: a big weekend ride landing the day before a key session, or bike volu
 | 12 | 9–15 Nov | **Down week** — DONE 80.6k | 80 (actual 80.6) |
 | 13 | 16–22 Nov | Sharpen — DONE 87.4k | 85 (actual 87.4) |
 | 14 | 23–29 Nov | Taper — DONE 60.8k | 60 (actual 60.8) |
-| 15 | 30 Nov–6 Dec | Race week | 35 + race |
+| 15 | 30 Nov–6 Dec | Race week — DONE: Valencia 2:57:39 (SUB 3) | 35 + race (actual 65.3) |
 
 Long run progression (Sundays): build 20 → 32–35 km by weeks 10–11. From week 5 it carries the MP work, since it's the only long session available.
 
@@ -142,6 +141,7 @@ Suggested tune-up: a half marathon around week 8 (12–18 Oct) to validate MP.
 ## Log
 Newest entries first. The daily task appends here.
 
+- **2026-12-06 (post-race)** — VALENCIA DONE: **2:57:39** (SUB 3), 42.75k GPS @4:09, HR 176/195, effort 469, rain 10C; even/negative split (~1:28:15 / ~1:29:24), km 40–42 @3:50–3:55, 4:15 opening. Sent race-result message; splits published to app. W15 run 65.3k. Retired W15 standing row. Next: recovery ~2 weeks, no structure; then half-marathon block toward Kew 10k 3 Apr 2027 and Hackney Half. Estimate resolved: sub-3 achieved.
 - **2026-12-06** — RACE DAY. No Telegram replies. New Strava: Sat 5 Dec Madrid shakeout 3.0k @5:28 (effort 16, cad 165). W15 to date: run 22.5k (2h11), bike 29.5k (1h24); 3h34. Prescribed: Valencia @4:15 to 30k, then by feel (4:05–4:12 if good). Past 5 (W10–W14) all 🟢. Estimate ~2:54, sub-3 ~80% unchanged. Countdown 0. Standing W15 row to prune tomorrow once result is in. App snapshot updated (+1).
 - **2026-12-05** — No Telegram replies. No new Strava since Thu 3 Dec morning ride; Fri 4 Dec nothing logged. W15 to date: run 19.5k (1h54), bike 29.5k (1h24); 3h18. Prescribed: Sat shakeout 3–4k @5:10–5:30, race prep; Valencia Sun 6 Dec @4:15 through 30k then by feel. Past 5 (W10–W14) all 🟢. Estimate ~2:54, sub-3 ~80% unchanged. Countdown 1 day. Standing W15 row prunes after 6 Dec. App snapshot not updated (nothing new). Strava via MCP.
 - **2026-12-04** — No Telegram replies. New Strava: Thu 3 Dec morning ride 9.9k (effort 12), no run. W15 to date: run 19.5k (1h54), bike 29.5k (1h24); 3h18. Easy budget used. Prescribed: rest or ≤3k @5:10–5:30 today, Sat 5 Dec 3–4k shakeout, Valencia Sun 6 Dec @4:15 through 30k. Past 5 (W10–W14) all 🟢. Estimate ~2:54, sub-3 ~80% unchanged. Countdown 2 days. Standing rows unchanged. App snapshot +1 activity. Strava via MCP. Note: early-week dots in Full plan table were set 🟢 generically (not re-verified for W1–W9).
