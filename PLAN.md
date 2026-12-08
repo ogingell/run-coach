@@ -152,6 +152,7 @@ Recovery 7–20 Dec: wk1 nothing/walks (≤5k @5:30–6:00 if he runs), wk2 ~30k
 ## Log
 Newest entries first. The daily task appends here.
 
+- **2026-12-08** — Telegram (update 197730298, 22:13 UTC 7 Dec): "Want the updated plan" — re-sent post-Valencia plan (recovery to 20 Dec, block from 21 Dec, Kew/Hackney targets). Message wrongly said 26 days to block start; corrected to 13 days in a follow-up. No new Strava since Valencia (via MCP). Acked. No standing instruction changes; still awaiting his confirmation and Hackney date.
 - **2026-12-07 (reply)** — Telegram: "Want the updated plan". Sent post-Valencia plan (recovery to 20 Dec, block from 21 Dec, Kew/Hackney targets); saved as new section in PLAN.md. No new Strava since Valencia. Awaiting his confirmation/Hackney date. No standing instruction changes.
 - **2026-12-07** — Post-race day 1. No Telegram replies, no new Strava activities since Valencia (via Strava MCP; bin/strava.sh lacks secrets in cloud). Block complete; no message sent (nothing to prescribe — recovery, no structure). No standing instructions changed; Kew 10k row still applies.
 - **2026-12-06 (post-race)** — VALENCIA DONE: **2:57:39** (SUB 3), 42.75k GPS @4:09, HR 176/195, effort 469, rain 10C; even/negative split (~1:28:15 / ~1:29:24), km 40–42 @3:50–3:55, 4:15 opening. Sent race-result message; splits published to app. W15 run 65.3k. Retired W15 standing row. Next: recovery ~2 weeks, no structure; then half-marathon block toward Kew 10k 3 Apr 2027 and Hackney Half. Estimate resolved: sub-3 achieved.
