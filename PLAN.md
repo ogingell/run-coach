@@ -152,6 +152,7 @@ Recovery 7–20 Dec: wk1 nothing/walks (≤5k @5:30–6:00 if he runs), wk2 ~30k
 ## Log
 Newest entries first. The daily task appends here.
 
+- **2026-12-11** — No Telegram replies. New Strava (MCP): Thu 10 Dec morning commute ride 9.9k (effort 11); no runs since Valencia. Recovery week 1 per draft post-Valencia plan; no message sent (nothing to prescribe). Still awaiting his confirmation of plan and Hackney date. No standing instruction changes. App snapshot +1.
 - **2026-12-10** — No Telegram replies. New Strava (MCP): Wed 9 Dec commute rides 9.9k (effort 7) + 9.7k (effort 8); no runs since Valencia. Recovery week 1 per draft post-Valencia plan; no message sent (nothing to prescribe). Still awaiting his confirmation of plan and Hackney date. No standing instruction changes. App snapshot +2.
 - **2026-12-09** — No Telegram replies. New Strava (MCP): Tue 8 Dec evening commute ride 9.8k (effort 6); no runs since Valencia. Recovery week 1 per draft post-Valencia plan; no message sent (nothing to prescribe). Awaiting his confirmation of plan and Hackney date. No standing instruction changes. App snapshot +1.
 - **2026-12-08** — Telegram (update 197730298, 22:13 UTC 7 Dec): "Want the updated plan" — re-sent post-Valencia plan (recovery to 20 Dec, block from 21 Dec, Kew/Hackney targets). Message wrongly said 26 days to block start; corrected to 13 days in a follow-up. No new Strava since Valencia (via MCP). Acked. No standing instruction changes; still awaiting his confirmation and Hackney date.
